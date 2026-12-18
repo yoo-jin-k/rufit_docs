@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Rufit
+  structure:
+    - type: space
+      key: space-rufit
+      title: 루핏
+      path: rufit
+      default: true
+      content:
+        directory: ./
+        language: ko
