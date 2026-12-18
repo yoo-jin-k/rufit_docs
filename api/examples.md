@@ -31,3 +31,31 @@ seconds는 10 또는 -10을 정수로 보냅니다. 정상 응답은 변경된 �
 | 409 | 마지막으로 읽은 버전과 현재 운동의 상태 |
 
 다른 요청은 [API 색인](index.md)에서 찾을 수 있습니다.
+
+## 체중을 저장하고 다시 확인하기
+
+`PUT /api/v1/measurements/weight/2026-12-01`에 해당 날짜의 최신 버전과 체중을 보냅니다. 아래 값은 예시입니다.
+
+```json
+{"version":2,"weight":70.5}
+```
+
+응답에서 date, version, weight를 확인한 뒤 GET /api/v1/measurements/weight의 items에서 같은 날짜를 대조합니다. 409라면 최신 값과 입력값을 먼저 비교합니다.
+
+## 단위와 세트
+
+`PUT /api/v1/preferences/units` 요청 예시입니다.
+
+```json
+{"version":0,"weightUnit":"LB"}
+```
+
+저장 후 GET으로 단위를 다시 읽습니다. 세트의 setType 기본값은 NORMAL이며 rpe는 생략하거나 5~10으로 보냅니다. 시간 종목은 durationSeconds를 사용하고 횟수를 함께 보내지 않습니다.
+
+## 결과가 불확실할 때
+
+| 요청 | 성공 판단 | 예외 처리 |
+| --- | --- | --- |
+| POST /api/v1/workouts/import | 이전 결과와 달력의 원본 운동을 대조합니다. | 응답 유실 시 같은 본문과 Idempotency-Key를 사용합니다. |
+| PUT /api/v1/social/posts/mine/{sourceId} | 원본별 게시물과 선택한 공개 범위를 다시 읽습니다. | 사진 실패 시 운동을 새로 만들지 않습니다. |
+| DELETE /api/v1/account | 204 뒤 기존 인증이 거절되는지 시험 계정에서 확인합니다. | 응답이 불분명하면 반복 삭제 전에 계정 상태부터 확인합니다. |
