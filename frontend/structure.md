@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 앱을 다시 열 때 | `src/app`과 `features/auth` | 세션 복구와 현재 계정 |
 | 종목을 찾을 때 | `features/exercises`와 `features/favorites` | 검색 필터, 즐겨찾기와 보관 상태 |
-| 세트를 편집할 때 | `features/workout` | 무게·횟수 입력과 시간 입력 구분, 저장 상태 |
+| 세트를 편집할 때 | `features/workout` | 무게, 횟수 입력과 시간 입력 구분, 저장 상태 |
 | 운동을 계정에 옮길 때 | `features/sync` | 이전 대상과 처리 결과, 재시도할 요청 |
 | 달력에서 다시 볼 때 | `features/calendar`와 `features/analysis` | 운동 날짜와 집계 기간 |
 | 오운완을 공유할 때 | `features/posts`와 `features/social` | 사진 준비, 게시물 저장, 친구 공개 범위 |

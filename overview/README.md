@@ -11,7 +11,7 @@
 | 기록을 돌아볼 때 | 달력과 분석 화면 | 운동한 날짜, 종목별 이력, 측정값 |
 | 친구와 공유할 때 | 오운완과 소셜 기능 | 선택한 사진과 메모, 공개 범위 |
 
-앱은 React Native·Expo와 TypeScript를 사용합니다. 서버는 Java 21과 Spring Boot로 요청을 처리하고 PostgreSQL에 기록을 저장합니다. 앱과 서버는 서로 다른 저장소에서 관리합니다.
+앱은 React Native와 Expo, TypeScript를 사용합니다. 서버는 Java 21과 Spring Boot로 요청을 처리하고 PostgreSQL에 기록을 저장합니다. 앱과 서버는 서로 다른 저장소에서 관리합니다.
 
 ## 예시로 따라가기
 

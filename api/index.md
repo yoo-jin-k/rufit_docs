@@ -2,7 +2,7 @@
 
 2026년 12월 19일 서버 컨트롤러에서 찾은 HTTP 매핑 선언 105개를 첫 경로별로 묶었습니다. 기본 경로와 메서드 경로를 정적으로 조합한 목록입니다. 실행 가능 여부와 요청 필드는 담당 컨트롤러와 요청 객체에서 확인하세요.
 
-## account · 7개
+## account (7개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -14,7 +14,7 @@
 | POST | `/api/v1/account/social-link-exchanges` | EmailAccountController |
 | POST | `/api/v1/account/social-merge-exchanges` | EmailAccountController |
 
-## auth · 10개
+## auth (10개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -29,15 +29,15 @@
 | POST | `/api/v1/auth/refresh` | AuthController |
 | POST | `/api/v1/auth/session-exchanges` | AuthController |
 
-## csrf · 1개
+## csrf (1개)
 
-로컬·테스트 전용 경로입니다. 운영 환경의 인증 절차에는 사용하지 않습니다.
+로컬, 테스트 전용 경로입니다. 운영 환경의 인증 절차에는 사용하지 않습니다.
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | GET | `/api/v1/csrf` | DevelopmentCsrfController |
 
-## exercises · 11개
+## exercises (11개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -53,20 +53,20 @@
 | PUT | `/api/v1/exercises/{id}/rest` | ExerciseRestController |
 | PUT | `/api/v1/exercises/{id}` | ExerciseController |
 
-## me · 1개
+## me (1개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | GET | `/api/v1/me` | CurrentAccountController |
 
-## measurements · 2개
+## measurements (2개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
 | GET | `/api/v1/measurements/{kind}` | MeasurementController |
 | PUT | `/api/v1/measurements/{kind}/{date}` | MeasurementController |
 
-## preferences · 4개
+## preferences (4개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -75,7 +75,7 @@
 | PUT | `/api/v1/preferences/rest` | RestPreferencesController |
 | PUT | `/api/v1/preferences/units` | UnitPreferencesController |
 
-## profile · 3개
+## profile (3개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -83,7 +83,7 @@
 | POST | `/api/v1/profile` | ProfileController |
 | PUT | `/api/v1/profile` | ProfileController |
 
-## routines · 9개
+## routines (9개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -97,7 +97,7 @@
 | POST | `/api/v1/routines` | RoutineController |
 | PUT | `/api/v1/routines/{id}` | RoutineController |
 
-## social · 30개
+## social (30개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
@@ -132,7 +132,7 @@
 | PUT | `/api/v1/social/posts/mine/{sourceId}` | JournalController |
 | PUT | `/api/v1/social/posts/{id}/like` | JournalController |
 
-## workouts · 27개
+## workouts (27개)
 
 | 방식 | 경로 | 담당 클래스 |
 | --- | --- | --- |
