@@ -15,5 +15,5 @@
 * [장애 사례와 회귀 검사](testing/incidents.md)
 * [검증 기록과 재현 방법](testing/scenarios.md)
 * [중복 저장과 동시 수정 구분하기](decisions/record-identity.md)
-* [문서 변경 이력](changelog/README.md)
+* [운동 기록을 확장한 과정](changelog/README.md)
 * [제품 변경 이력](changelog/product.md)
